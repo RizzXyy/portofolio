@@ -67,28 +67,48 @@ export const SKILLS = {
   ],
 };
 
-export const ORGANIZATIONS: Organization[] = [
+export const ORGANIZATIONS = [
   {
-    role: "Staff Media Kreatif — Divisi Infokom",
-    roleEn: "Creative Media Staff — Infokom Division",
-    organization: "Himpunan Mahasiswa Informatika (HIMTIKA) UNSIKA",
-    period: "2025 – Sekarang",
+    organization: "Himpunan Mahasiswa Informatika (HIMTIKA)",
+    role: "Anggota Divisi Informasi dan Komunikasi",
+    roleEn: "Information & Communication Division Member",
+    period: "Jan 2025 - Nov 2025",
     description:
-      "Memproduksi konten edukatif, mengelola publikasi serta dokumentasi kegiatan himpunan, dan menjaga konsistensi branding media sosial.",
+      "Mengelola publikasi, konten kreatif, dan alur komunikasi kegiatan akademik/non-akademik kampus.",
     descriptionEn:
-      "Produced educational content, managed event publication and documentation, and maintained consistent social media branding.",
+      "Managed publications, creative content, and communication flows for academic and campus events.",
   },
   {
-    role: " Juru Adat Ambalan Prabu Siliwangi",
-    roleEn: "General Treasurer (2 Terms) & Customary Officer (Juru Adat)",
-    organization: "Pramuka SMAN 1 Majalaya",
-    period: "Masa SMA",
+    organization: "Saka Wira Kartika Koramil 0401/Kota",
+    role: "Bendahara Umum",
+    roleEn: "General Treasurer",
+    period: "2022 - 2024",
     description:
-      "Mengelola administrasi selama dua periode serta memimpin tata adat dan koordinasi kegiatan kepramukaan.",
+      "Menyusun RAB, mencatat arus kas, mengarsipkan bukti transaksi, dan menyusun LPJ keuangan organisasi.",
     descriptionEn:
-      "Managed organizational financial administration across two terms and led traditional protocols and scouting activity coordination.",
+      "Prepared budgets (RAB), tracked cash flow, archived transaction records, and compiled financial reports.",
+  },
+  {
+    organization: "Ambalan Prabu Siliwangi - Martha Tiahahu",
+    role: "Pemangku Adat",
+    roleEn: "Customary Council Lead",
+    period: "2023 - 2024",
+    description:
+      "Menjaga kode etik organisasi, memimpin sidang adat, dan menjadi mediator internal anggota.",
+    descriptionEn:
+      "Upheld organizational ethics, presided over council sessions, and mediated internal member disputes.",
   },
 ];
+
+export const COMMITTEE_EXPERIENCE = [
+  { event: "SEMANTIK 9.0", role: "Koordinator PDD", roleEn: "PDD Coordinator", year: "2025" },
+  { event: "Multimedia Study Club", role: "Koordinator", roleEn: "Coordinator", year: "2025" },
+  { event: "Musyawarah Anggota", role: "Bendahara Pelaksana", roleEn: "Executive Treasurer", year: "2025" },
+  { event: "HIMTIKA GROW UP", role: "Anggota PDD", roleEn: "PDD Member", year: "2025" },
+  { event: "IT Bootcamp", role: "Anggota PDD", roleEn: "PDD Member", year: "2025" },
+  { event: "Inaugurasi", role: "Anggota PDD", roleEn: "PDD Member", year: "2025" },
+];
+
 
 export const PROJECTS: Project[] = [
   {
@@ -104,7 +124,7 @@ export const PROJECTS: Project[] = [
     highlight: "Siap Implementasi Sekolah",
     highlightEn: "School-Ready Platform",
     demoUrl: "https://supervisi-digital-inky.vercel.app/login",
-    //image: "/images/projects/supervisi-digital.png",
+    image: "/images/projects/supervisi-digital.jpg",
     repoUrl: "https://github.com/RizzXyy/supervisi-digital",
   },
   {
@@ -202,7 +222,7 @@ export const CERTIFICATES: Certificate[] = [
     title: "Kompetisi UI/UX Design (Kelana)",
     titleEn: "UI/UX Design Competition (Kelana)",
     issuer: "Top 5 Finalist — UI/UX Design Competition, Pekan IT (Universitas Singaperbangsa Karawang)",
-    date: "2026",
+    date: "2025",
     category: "Kompetisi",
     categoryEn: "Competition",
     image: "/images/certificates/kelana.jpg",
@@ -238,5 +258,45 @@ export const CERTIFICATES: Certificate[] = [
     categoryEn: "Competition",
     image: "/images/certificates/aksara.jpg",
     credentialUrl: "#",
+  },
+  {
+  title: "Akselerasi Karier dan Produktivitas dengan Gemini",
+  titleEn: "Career Acceleration and Productivity with Gemini",
+  category: "Sertifikasi",
+  categoryEn: "AI & Productivity",
+  issuer: "Dicoding",
+  date: "2026",
+  image: "/images/certificates/gemini-produktivitas.jpg",
+},
+{
+  title: "Memulai Pemrograman Dengan Java",
+  titleEn: "Getting Started with Java Programming",
+  category: "Sertifikasi",
+  categoryEn: "Programming & OOP",
+  issuer: "Dicoding",
+  date: "2026",
+  image: "/images/certificates/memulai-java.jpg",
+},
+];
+export const WORK_EXPERIENCE = [
+  {
+    company: "Persatuan Sepak Bola Seluruh Indonesia (PSSI) Karawang",
+    role: "Freelance - Graphic Design",
+    roleEn: "Freelance - Graphic Design",
+    period: "Jun 2025 - Agu 2025",
+    description:
+      "Merancang aset visual promosi lomba, dokumentasi foto/video kegiatan resmi, dan menjaga konsistensi branding.",
+    descriptionEn:
+      "Designed promotional assets, documented official events via photo/video, and maintained brand consistency.",
+  },
+  {
+    company: "Virexa Futsal Academy Karawang",
+    role: "Freelance - Media Kreatif",
+    roleEn: "Freelance - Creative Media",
+    period: "Feb 2026 - Mei 2026",
+    description:
+      "Membuat poster digital latihan/turnamen, dokumentasi langsung, dan konten kreatif untuk identitas akademi.",
+    descriptionEn:
+      "Created training/tournament posters, on-site coverage, and creative content for academy branding.",
   },
 ];

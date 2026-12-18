@@ -7,8 +7,10 @@ import {
   PROFILE,
   SKILLS,
   ORGANIZATIONS,
+  COMMITTEE_EXPERIENCE, 
   PROJECTS,
   CERTIFICATES,
+  WORK_EXPERIENCE,
 } from "@/data/portfolio";
 import ContactForm from "@/components/ContactForm";
 import ProjectCard from "@/components/ProjectCard";
@@ -41,7 +43,7 @@ const COPY = {
     viewCertLink: "Lihat sertifikat & lomba",
     statusLeft: "READY",
     statusMid: "FULL-STACK & UI/UX",
-    statusRight: "OPEN TO WORK",
+    statusRight: "OPEN TO WORK & INTERSHIP",
     skillsHeading: "Keahlian & Tech Stack",
     feBadge: "FRONT-END & UI/UX",
     feTitle: "Desain & Antarmuka",
@@ -53,6 +55,10 @@ const COPY = {
     filterAll: "SEMUA",
     orgHeading: "Pengalaman Organisasi",
     orgSub: "Peran aktif dalam organisasi kampus dan kepemimpinan.",
+    workHeading: "Pengalaman Kerja",
+    workSub: "Pengalaman freelance di bidang desain grafis dan media kreatif.",
+    committeeHeading: "Pengalaman Kepanitiaan",
+    committeeSub: "Keterlibatan aktif dalam kepanitiaan dan kegiatan organisasi.",
     certsHeading: "Sertifikat & Lomba",
     certsSub: "Klik pada gambar sertifikat untuk memperbesar (zoom).",
     zoomHint: "Klik untuk zoom 🔍",
@@ -82,7 +88,7 @@ const COPY = {
     viewCertLink: "View certificates & awards",
     statusLeft: "READY",
     statusMid: "FULL-STACK & UI/UX",
-    statusRight: "OPEN TO WORK",
+    statusRight: "OPEN TO WORK & INTERNSHIP",
     skillsHeading: "Skills & Tech Stack",
     feBadge: "FRONT-END & UI/UX",
     feTitle: "Design & Interface",
@@ -94,6 +100,10 @@ const COPY = {
     filterAll: "ALL",
     orgHeading: "Organizational Experience",
     orgSub: "Active leadership and creative roles in student organizations.",
+    workHeading: "Work Experience",
+    workSub: "Freelance experience in graphic design and creative media.",
+    committeeHeading: "Committee Experience",
+    committeeSub: "Active involvement in committees and organizational events.",
     certsHeading: "Certificates & Awards",
     certsSub: "Click any certificate image to zoom in.",
     zoomHint: "Click to zoom 🔍",
@@ -900,6 +910,98 @@ export default function Home() {
                   }`}
                 >
                   {lang === "id" ? org.description : org.descriptionEn}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Work Experience */}
+      <section id="work-experience" className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+        <SectionHeading
+          eyebrow={lang === "id" ? "Karier" : "Career"}
+          title={t.workHeading}
+          subtitle={t.workSub}
+          isDark={isDark}
+        />
+
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
+          {WORK_EXPERIENCE.map((work, idx) => (
+            <motion.div
+              key={`${work.company}-${work.role}`}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.45, delay: idx * 0.1 }}
+              whileHover={{ y: -5 }}
+              className={`group relative overflow-hidden rounded-xl border-2 p-6 ${
+                isDark
+                  ? "border-zinc-700 bg-zinc-900 shadow-[4px_4px_0px_#3f3f46]"
+                  : "border-zinc-900 bg-white shadow-[4px_4px_0px_#18181b]"
+              }`}
+            >
+              <div className="pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full bg-blue-400/10 transition-transform duration-500 group-hover:scale-150" />
+              <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-xs">
+                <span className="rounded bg-blue-500 px-2 py-0.5 font-bold text-white">
+                  {work.period}
+                </span>
+                <span className={`font-semibold ${isDark ? "text-zinc-400" : "text-zinc-600"}`}>
+                  {work.company}
+                </span>
+              </div>
+              <h3 className="mt-3 text-lg font-extrabold">
+                {lang === "id" ? work.role : work.roleEn}
+              </h3>
+              <p className={`mt-2 text-sm leading-relaxed ${isDark ? "text-zinc-300" : "text-zinc-600"}`}>
+                {lang === "id" ? work.description : work.descriptionEn}
+              </p>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* Committee Experience */}
+      <section
+        id="committee-experience"
+        className={`border-y-2 ${
+          isDark ? "border-zinc-800 bg-zinc-900/40" : "border-zinc-200 bg-white/70"
+        }`}
+      >
+        <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+          <SectionHeading
+            eyebrow={lang === "id" ? "Kepanitiaan" : "Committee"}
+            title={t.committeeHeading}
+            subtitle={t.committeeSub}
+            isDark={isDark}
+          />
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {COMMITTEE_EXPERIENCE.map((item, idx) => (
+              <motion.div
+                key={`${item.event}-${item.role}-${item.year}`}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.35, delay: idx * 0.05 }}
+                whileHover={{ y: -4, scale: 1.01 }}
+                className={`rounded-xl border-2 p-5 ${
+                  isDark
+                    ? "border-zinc-700 bg-zinc-900 shadow-[3px_3px_0px_#3f3f46]"
+                    : "border-zinc-900 bg-white shadow-[3px_3px_0px_#18181b]"
+                }`}
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <span className="inline-block rounded bg-emerald-400 px-2 py-0.5 font-mono text-[10px] font-bold text-zinc-950">
+                    {item.year}
+                  </span>
+                  <span className={`font-mono text-[10px] ${isDark ? "text-zinc-500" : "text-zinc-400"}`}>
+                    {lang === "id" ? "Kepanitiaan" : "Committee"}
+                  </span>
+                </div>
+                <h3 className="mt-3 font-extrabold leading-snug">{item.event}</h3>
+                <p className={`mt-1 text-sm ${isDark ? "text-zinc-300" : "text-zinc-600"}`}>
+                  {lang === "id" ? item.role : item.roleEn}
                 </p>
               </motion.div>
             ))}

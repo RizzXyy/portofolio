@@ -15,7 +15,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Rizki Isma Ramadhani | Full-Stack & UI/UX Portfolio",
   description:
-    "Portofolio Rizki Isma Ramadhani — Full-Stack Developer & UI/UX Designer. Kumpulan proyek web, mockup, kompetisi, dan sertifikat.",
+    "Portofolio Rizki Isma Ramadhani – Full-Stack Developer & UI/UX Designer. Kumpulan proyek web, mockup, kompetisi, dan sertifikat.",
+  icons: {
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

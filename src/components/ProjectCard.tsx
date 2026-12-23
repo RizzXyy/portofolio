@@ -38,11 +38,18 @@ export default function ProjectCard({
     lang === "id"
       ? "Arahkan kursor untuk membalik kartu"
       : "Hover to flip the card";
-  const demoLabel = lang === "id" ? "Live Demo" : "Live Demo";
-  const repoLabel = "GitHub";
 
   const hasDemo = isValidLink(project.demoUrl);
   const hasRepo = isValidLink(project.repoUrl);
+  const isUiUxOnly =
+    project.category.toLowerCase().includes("ui/ux") && !hasRepo;
+
+  const demoLabel = isUiUxOnly
+    ? lang === "id"
+      ? "Lihat Prototype"
+      : "View Prototype"
+    : "Live Demo";
+  const repoLabel = "GitHub";
 
   return (
     <motion.article

@@ -139,8 +139,9 @@ export const PROJECTS: Project[] = [
     tech: ["Web App", "AI Screener", "Full-Stack"],
     highlight: "Kompetisi Software Development",
     highlightEn: "Software Development Competition",
-    demoUrl: "#",
-    repoUrl: "#",
+    image: "/images/projects/aksara.jpg",
+    demoUrl: "https://aksara.techsoft.my.id/",
+    repoUrl: "https://github.com/AbdulHalim26/project_ihsg.git",
   },
   {
     title: "AgriGuard",
@@ -154,8 +155,9 @@ export const PROJECTS: Project[] = [
     tech: ["JavaScript", "Next.js", "Node.js", "REST API"],
     highlight: "Kompetisi Software Development",
     highlightEn: "Software Development Competition",
-    demoUrl: "#",
-    repoUrl: "https://github.com/RizzXyy/chaintrack-agro",
+    demoUrl: "https://agriguard-five.vercel.app/",
+    image: "/images/projects/agriguard.jpg",
+    repoUrl: "https://github.com/AbdulHalim26/agriguard.git",
   },
   {
     title: "FOORE (Food for Reuse & Ecosystem)",
@@ -169,7 +171,8 @@ export const PROJECTS: Project[] = [
     tech: ["Figma", "UI/UX Design", "Prototyping"],
     highlight: "Kompetisi UI/UX",
     highlightEn: "UI/UX Competition",
-    demoUrl: "#",
+    demoUrl: "https://www.figma.com/design/aEGTRGJW2SUTvbHO6esAyp/Tim-Cukurukuk---FOORE?node-id=0-1&t=bDqPlN5EgXkTog7X-1",
+    image: "/images/projects/foore.jpg",
     repoUrl: "#",
   },
   {
@@ -184,7 +187,8 @@ export const PROJECTS: Project[] = [
     tech: ["Figma", "UI/UX Design", "User Flow"],
     highlight: "Kompetisi UI/UX",
     highlightEn: "UI/UX Competition",
-    demoUrl: "#",
+    demoUrl: "https://www.figma.com/design/rlz41wIUXXiQujSgSQGmW3/KELANA-APP?node-id=117-1811&t=GbsMTkK6i7AjhGzV-1",
+    image: "/images/projects/kelana.jpg",
     repoUrl: "#",
   },
   {
@@ -197,24 +201,26 @@ export const PROJECTS: Project[] = [
     descriptionEn:
       "Multi-role store operations management system (Admin, Store Owner, Staff) focusing on item inventory, product units, and stock tracking.",
     tech: ["Laravel", "PHP", "MySQL", "Git"],
-    demoUrl: "#",
-    repoUrl: "#",
+    demoUrl: "https://kelolarejeki.my.id/login",
+    image: "/images/projects/kelola.jpg",
+    repoUrl: "https://github.com/ursystempass/Kelola.in.git",
   },
   {
-    title: "Promo Jajan Murce",
-    category: "UI/UX & Web" as Project["category"],
-    role: "Product Designer & Web Developer",
-    roleEn: "Product Designer & Web Developer",
-    description:
-      "Storefront web mobile-first untuk produk F&B dan layanan digital dengan alur pemesanan cepat serta integrasi pembayaran QRIS.",
-    descriptionEn:
-      "Mobile-first web storefront for F&B items and digital services featuring fast ordering flow and QRIS payment integration.",
-    tech: ["Next.js", "Tailwind CSS", "QRIS Integration"],
-    highlight: "Mobile-First Storefront",
-    highlightEn: "Mobile-First Storefront",
-    demoUrl: "#",
-    repoUrl: "#",
-  },
+      title: "Kala Temu",
+      category: "UI/UX & Web" as Project["category"],
+      role: "Product Designer & Web Developer",
+      roleEn: "Product Designer & Web Developer",
+      description:
+        "Layanan undangan pernikahan dan acara digital (kalatemu.id) dengan estetika sage green dan champagne gold, katalog WhatsApp Business, serta alur pembayaran QRIS.",
+      descriptionEn:
+        "Digital wedding and event invitation service (kalatemu.id) styled in sage green and champagne gold with a WhatsApp Business catalog and QRIS payment flow.",
+      tech: ["Next.js", "Tailwind CSS", "WhatsApp Business"],
+      highlight: "Sage & Gold Wedding Invites",
+      highlightEn: "Sage & Gold Wedding Invites",
+      demoUrl: "https://kalatemu-smoky.vercel.app/",
+      image: "/images/projects/kalatemu.jpg",
+      repoUrl: "https://github.com/RizzXyy/kalatemu.git",
+    },
 ];
 
 export const CERTIFICATES: Certificate[] = [
